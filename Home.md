@@ -1,5 +1,7 @@
 # Welcome to the eden-s-book-store wiki! 💡
 
+
+
 Eden’s Book Store is a web app, where you can review some books, add rating to them. It is fully responsive, built mainly for mobile devices, but looks cool on tablets, and desktop view too.
 
 ![asd](https://media.giphy.com/media/lPdL3JVTRpAFgY4s8N/giphy.gif)
@@ -74,4 +76,6 @@ Maybe a simple authenticate system using Firebase
 <br>
 Do a Polling, so if there’s new book added, send a notification to the users via the js notification library
 <br>
+
+![](https://ouch-cdn.icons8.com/preview/331/b9127302-6604-41ce-a59d-28e341b4cc3d.png)
 
