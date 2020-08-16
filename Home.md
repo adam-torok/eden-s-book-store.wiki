@@ -3,10 +3,9 @@
 Eden’s Book Store is a web app, where you can review some books, add rating to them. It is fully responsive, built mainly for mobile devices, but looks cool on tablets, and desktop view too.
 
 ![asd](https://media.giphy.com/media/lPdL3JVTRpAFgY4s8N/giphy.gif)
-
 ![](https://media.giphy.com/media/iIkKmIdbZoPvqBgV4l/giphy.gif)
 
-_Sorry for bad gif quality_
+_Sorry for poor gif quality_
 🤷🏼‍♀️
 
 
