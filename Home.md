@@ -1,6 +1,6 @@
 # Welcome to the eden-s-book-store wiki! 💡
 
-
+Sorry, yet i didnt upload the restapi yet
 
 Eden’s Book Store is a web app, where you can review some books, add rating to them. It is fully responsive, built mainly for mobile devices, but looks cool on tablets, and desktop view too.
 
